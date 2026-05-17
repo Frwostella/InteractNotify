@@ -1,0 +1,15 @@
+name: InteractNotify
+version: 1.0.0
+main: jre.frwostella.interactNotify.BlockNotifyPlugin
+api-version: '1.21'
+author: Frwostella
+
+commands:
+  interactnotify:
+    description: Main InteractNotify command
+    usage: /interactnotify <wand|reload|clear>
+    permission: interactnotify.admin
+
+permissions:
+  interactnotify.admin:
+    default: op

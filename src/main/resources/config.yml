@@ -1,0 +1,33 @@
+selected-block:
+  world: ""
+  x: 0
+  y: 0
+  z: 0
+
+cooldown-seconds: 5
+
+remove-selected-after-use: true
+
+wand:
+  material: BLAZE_ROD
+  name: "&eInteractNotify Wand"
+  lore:
+    - "&7Right-click a block to select it."
+    - "&7Only the selected block will notify players."
+
+messages:
+  no-permission: "&cYou don't have permission."
+  usage: "&cUsage: /interactnotify <wand|reload>"
+  reload: "&aInteractNotify config reloaded!"
+  wand-given: "&aYou received the InteractNotify wand."
+  selected: "&aSelected block at &e%x% %y% %z% &7in world &e%world%&a."
+  no-block-selected: "&cNo selected block has been set yet."
+  removed-after-use: "&cThe selected block has now been removed from InteractNotify."
+  self: "&aYou interacted with the special block!"
+  broadcast: "&e%player% &7has interacted with the special block!"
+
+sound:
+  enabled: true
+  name: ENTITY_EXPERIENCE_ORB_PICKUP
+  volume: 1.0
+  pitch: 1.0
